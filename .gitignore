@@ -1,0 +1,11 @@
+# MounRiver generated build output
+obj/
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.siz
+
+# Local MounRiver workspace cache
+.mrs/
